@@ -1,0 +1,19 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Data (often large)
+data/anaemic/
+data/non_anaemic/
+data/processed/
+
+# Models (optional: commit small .pkl if you want)
+# models/*.pkl
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store

@@ -1,0 +1,4 @@
+# Put your dataset here:
+# - data/anaemic/   (images of anaemic cases)
+# - data/non_anaemic/   (images of non-anaemic cases)
+# Then run: python src/preprocess.py

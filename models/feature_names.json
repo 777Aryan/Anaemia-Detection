@@ -1,0 +1,15 @@
+[
+  "mean_R",
+  "std_R",
+  "mean_G",
+  "std_G",
+  "mean_B",
+  "std_B",
+  "mean_L",
+  "std_L",
+  "mean_A",
+  "std_A",
+  "mean_B_lab",
+  "std_B_lab",
+  "R_ratio"
+]
